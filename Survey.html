@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customer Feedback Survey</title>
+</head>
+<body>
+  <h1>Customer Experience Feedback Form</h1>
+  <p>Please help us improve by completing this short feedback form. It takes less than 2 minutes.</p>
+
+  <form action="#" method="post">
+    <section>
+      <h2>Your Details</h2>
+
+      <label for="full-name">Full Name:</label>
+      <input id="full-name" name="full-name" type="text" autocomplete="name" />
+
+      <label for="email">Email Address:</label>
+      <input id="email" name="email" type="email" required autocomplete="email" />
+
+      <label for="visit-date">Date of Visit:</label>
+      <input id="visit-date" name="visit-date" type="date" />
+    </section>
+
+    <section>
+      <h2>Your Feedback</h2>
+
+      <fieldset>
+        <legend>Overall satisfaction</legend>
+
+        <label for="sat-5">
+          <input id="sat-5" name="satisfaction" type="radio" value="very-satisfied" required />
+          Very satisfied
+        </label>
+
+        <label for="sat-4">
+          <input id="sat-4" name="satisfaction" type="radio" value="satisfied" />
+          Satisfied
+        </label>
+
+        <label for="sat-3">
+          <input id="sat-3" name="satisfaction" type="radio" value="neutral" />
+          Neutral
+        </label>
+
+        <label for="sat-2">
+          <input id="sat-2" name="satisfaction" type="radio" value="dissatisfied" />
+          Dissatisfied
+        </label>
+
+        <label for="sat-1">
+          <input id="sat-1" name="satisfaction" type="radio" value="very-dissatisfied" />
+          Very dissatisfied
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Which services did you use?</legend>
+
+        <label for="service-consultation">
+          <input id="service-consultation" name="services" type="checkbox" value="consultation" />
+          Consultation
+        </label>
+
+        <label for="service-purchase">
+          <input id="service-purchase" name="services" type="checkbox" value="purchase" />
+          Purchase
+        </label>
+
+        <label for="service-support">
+          <input id="service-support" name="services" type="checkbox" value="support" />
+          Support
+        </label>
+
+        <label for="service-delivery">
+          <input id="service-delivery" name="services" type="checkbox" value="delivery" />
+          Delivery
+        </label>
+
+        <label for="service-other">
+          <input id="service-other" name="services" type="checkbox" value="other" />
+          Other
+        </label>
+      </fieldset>
+
+      <label for="quality">Service quality (1–5):</label>
+      <input id="quality" name="quality" type="number" min="1" max="5" required />
+
+      <label for="friendliness">Staff friendliness (1–5):</label>
+      <input id="friendliness" name="friendliness" type="number" min="1" max="5" required />
+
+      <label for="speed">Speed of service (1–5):</label>
+      <input id="speed" name="speed" type="number" min="1" max="5" required />
+
+      <label for="value">Value for money (1–5):</label>
+      <input id="value" name="value" type="number" min="1" max="5" required />
+
+      <label for="liked-most">What did you like most?</label>
+      <textarea id="liked-most" name="liked-most" rows="4" cols="30" required></textarea>
+
+      <label for="improve">What should we improve?</label>
+      <textarea id="improve" name="improve" rows="4" cols="30"></textarea>
+
+      <fieldset>
+        <legend>Would you recommend us to others?</legend>
+
+        <label for="rec-yes">
+          <input id="rec-yes" name="recommend" type="radio" value="yes" required />
+          Yes
+        </label>
+
+        <label for="rec-no">
+          <input id="rec-no" name="recommend" type="radio" value="no" />
+          No
+        </label>
+      </fieldset>
+
+      <label for="follow-up">
+        <input id="follow-up" name="follow-up" type="checkbox" value="yes" />
+        You may contact me about my feedback
+      </label>
+    </section>
+
+    <button type="submit">Submit Feedback</button>
+    <button type="reset">Clear Form</button>
+  </form>
+</body>
+</html>
